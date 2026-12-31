@@ -1,0 +1,28 @@
+Package: devzos-desktop
+Architecture: amd64
+Version: 1.0.2+2
+Priority: optional
+Section: x11
+Maintainer: DevzCafe <devzcafe@users.noreply.github.com>
+Installed-Size: 6056
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.21.5), liblightdm-gobject-1-0 (>= 1.12.2), libpango-1.0-0 (>= 1.37.2), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libvte-2.91-0 (>= 0.51.90), libwnck-3-0 (>= 3.2.0), libx11-6 (>= 2:1.2.99.901), libxi6 (>= 2:1.2.99.4), libxss1,
+ xserver-xorg-core, xserver-xorg-input-libinput, x11-xserver-utils, x11-utils, xinit, xauth, xdotool, wmctrl, scrot, xclip, xinput, xss-lock, xsettingsd,
+ icewm, lightdm, libgl1-mesa-dri, plymouth, plymouth-label, grub-common, dconf-cli,
+ libglib2.0-bin, librsvg2-common,
+ python3, python3-gi, python3-gi-cairo, python3-mutagen, gir1.2-gtk-3.0, gir1.2-secret-1,
+ network-manager, wpasupplicant, pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, bluez, pulseaudio-utils, alsa-utils, alsa-ucm-conf, alsa-topology-conf,
+ dunst, libnotify-bin, polkitd, pkexec, gnome-keyring, libpam-gnome-keyring, xdg-utils, xdg-user-dirs, xdg-desktop-portal-gtk, desktop-file-utils,
+ gvfs, udisks2, upower, brightnessctl, brightness-udev, rfkill, sshfs, openssh-client, nftables, unattended-upgrades, zram-tools, ca-certificates, curl,
+ ibus, ibus-avro, ibus-gtk3, fonts-noto-core, fonts-jetbrains-mono
+Recommends: mousepad, ristretto, atril, mpv, file-roller, intel-microcode
+Filename: pool/stable/devzos-desktop_1.0.2+2_amd64.deb
+Size: 2185708
+MD5sum: 59f88ec5280dc873c03277f90f0342ec
+SHA1: 50127c0f4f0d009f03bb0b4d392ccd4e94690c0a
+SHA256: 3e7cbd4319c145ac6a1c1d64071be4a4ad641acbdd8e97d29773b4581325e845
+SHA512: 7cf510a60c483efba4d6c65ff9ccea48d553c9eed01d74a051faa491459b8475a1eac4f500bff3bdbe02d4dde7165ee1d7878c2770ad118538de4af9393fc8e0
+Description: devzOS desktop for Debian
+ A light, clean and developer friendly desktop: shell, login and boot
+ screens, terminal with SSH hosts, files, settings, software and
+ developer environments.
+

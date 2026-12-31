@@ -1,0 +1,20 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 16:22:25 +0000
+Label: devzOS
+Origin: devzOS
+Suite: stable
+MD5Sum:
+ 1c893852013250198d43a2dd5fd564f5             2097 main/binary-amd64/Packages
+ 0fb1a6fd8db8fb414e94ffc759d1b768             1192 main/binary-amd64/Packages.gz
+SHA1:
+ 66dda6086a601d004446dde29dbc230c565a013f             2097 main/binary-amd64/Packages
+ 1ed2adbc4cf75c76d14972e7074a8362ff82f7d0             1192 main/binary-amd64/Packages.gz
+SHA256:
+ 9b6fa98e92117b161da329263e0b24345f3784c6f56b86158066b0432ed4ad34             2097 main/binary-amd64/Packages
+ f2b1461bd092654e13fdf8d2ae731e482d152cb6aed8d0583c64f31619c4f975             1192 main/binary-amd64/Packages.gz
+SHA512:
+ aad6e09dc98b3d6609aa1662a8e65185cd2dec71ab7606d7363a43ef320a22c5f3ac3288e141b559f2f3507895abf6691a3386183b733eb0f5d80b8cba7fbb69             2097 main/binary-amd64/Packages
+ b1c2f5b6a64ad0e8280031b04d34d855c5b5ef462f3fc5ad0810edaff4147609ff3e062e845b74795192ac0bc0fc70326af25f6d533d39ee4ed332b40b3ca93e             1192 main/binary-amd64/Packages.gz
